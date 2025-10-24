@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/WEB_Extended_products_list_in_Redux/static/css/main.e6c13ad2.css",
+    "main.js": "/WEB_Extended_products_list_in_Redux/static/js/main.016035e5.js",
+    "index.html": "/WEB_Extended_products_list_in_Redux/index.html",
+    "main.e6c13ad2.css.map": "/WEB_Extended_products_list_in_Redux/static/css/main.e6c13ad2.css.map",
+    "main.016035e5.js.map": "/WEB_Extended_products_list_in_Redux/static/js/main.016035e5.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.e6c13ad2.css",
+    "static/js/main.016035e5.js"
+  ]
+}
